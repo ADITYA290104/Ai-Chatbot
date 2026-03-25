@@ -1,16 +1,133 @@
-# React + Vite
+# 🤖 AI Chatbot (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive AI chatbot built using React.js. This project provides a clean user interface and real-time interaction with an AI backend.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 💬 Real-time chat interface
+* ⚡ Fast and responsive UI
+* 🎨 Clean and modern design
+* 🔄 Dynamic message rendering
+* 📱 Mobile-friendly layout
+* 🔐 Environment variable support (.env)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* JavaScript (ES6+)
+* CSS3
+* Vite / Create React App
+
+---
+
+## 📂 Project Structure
+
+```
+my-ai-chatbot/
+│── public/
+│── src/
+│   ├── components/
+│   │   ├── ChatBox.jsx
+│   │   ├── Message.jsx
+│   │   └── InputBox.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│── .env
+│── package.json
+│── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/ai-chatbot.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd ai-chatbot
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+## ▶️ Run the Project
+
+```bash
+npm run dev
+```
+
+The app will run on:
+
+```
+http://localhost:5173/
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the root directory:
+
+```
+VITE_API_KEY=your_api_key_here
+VITE_API_URL=https://api.example.com
+```
+
+⚠️ Note:
+
+* Do not expose your API keys publicly
+* Restart server after updating `.env`
+
+---
+
+---
+
+## 📌 Future Enhancements
+
+* 🤖 AI typing animation
+* 🌙 Dark mode support
+* 🗂 Chat history storage
+* 🔊 Voice input/output
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Submit a pull request
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 🙌 Acknowledgements
+
+* OpenAI API / AI services
+* React community
+
+---
+
+⭐ If you like this project, give it a star!
